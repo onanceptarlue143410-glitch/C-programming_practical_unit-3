@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+    int n, i, sum = 0;
+    float avg;
+    printf("Enter N: ");
+    scanf("%d", &n);
+
+    int *a = (int*)malloc(n * sizeof(int));
+
+    for(i=0;i<n;i++) scanf("%d",&a[i]);
+
+    for(i=0;i<n;i++) sum += a[i];
+
+    avg = (float)sum / n;
+
+    printf("Sum = %d\nAverage = %.2f\n", sum, avg);
+
+    free(a);
+}
